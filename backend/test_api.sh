@@ -44,7 +44,19 @@ else
 fi
 echo ""
 
-# Test 5: Get Analytics
+# Test 5: Get Profile Picture
+echo "5. Testing Profile Picture..."
+curl -s -X GET "$BASE_URL/profile-picture" -o downloaded_profile.png
+if [ -f downloaded_profile.png ]; then
+  echo "✓ Profile picture downloaded successfully"
+  ls -lh downloaded_profile.png
+  rm downloaded_profile.png
+else
+  echo "✗ Profile picture download failed"
+fi
+echo ""
+
+# Test 6: Get Analytics
 echo "5. Testing Analytics endpoint..."
 curl -s -X GET "$BASE_URL/analytics" | jq .
 echo ""
