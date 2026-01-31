@@ -61,8 +61,8 @@ echo "6. Testing Analytics endpoint..."
 curl -s -X GET "$BASE_URL/analytics" | jq .
 echo ""
 
-# Test 6: Legacy Status Check
-echo "6. Testing Legacy Status Check..."
+# Test 7: Legacy Status Check
+echo "7. Testing Legacy Status Check..."
 curl -s -X POST "$BASE_URL/status" \
   -H "Content-Type: application/json" \
   -d '{
