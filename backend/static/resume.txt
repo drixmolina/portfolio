@@ -1,0 +1,11 @@
+SAMPLE RESUME
+=============
+
+This is a placeholder resume file.
+
+To use your actual resume:
+1. Replace this file with your resume.pdf or resume.docx
+2. Place it in /app/backend/static/ directory
+3. The download endpoint will automatically serve it
+
+The backend will look for any file matching "resume.*" pattern in the static directory.
