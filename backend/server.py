@@ -221,6 +221,26 @@ async def download_resume(request: Request):
         logger.error(f"Failed to download resume: {str(e)}")
         raise HTTPException(status_code=500, detail=f"Failed to download resume: {str(e)}")
 
+@api_router.get("/profile-picture")
+async def get_profile_picture():
+    """Get profile picture"""
+    try:
+        profile_pic = STATIC_DIR / "profile-picture.png"
+        
+        if not profile_pic.exists():
+            raise HTTPException(status_code=404, detail="Profile picture not found")
+        
+        return FileResponse(
+            path=str(profile_pic),
+            media_type='image/png',
+            filename="profile-picture.png"
+        )
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Failed to get profile picture: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"Failed to get profile picture: {str(e)}")
+
 # ============= ANALYTICS ENDPOINTS =============
 
 @api_router.get("/analytics", response_model=AnalyticsResponse)
