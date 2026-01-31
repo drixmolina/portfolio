@@ -57,7 +57,7 @@ fi
 echo ""
 
 # Test 6: Get Analytics
-echo "5. Testing Analytics endpoint..."
+echo "6. Testing Analytics endpoint..."
 curl -s -X GET "$BASE_URL/analytics" | jq .
 echo ""
 
