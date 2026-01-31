@@ -11,7 +11,10 @@ Complete FastAPI backend with contact form, email notifications, resume download
 ### 2. Resume Download API
 - **GET** `/api/resume/download` - Download resume file with analytics tracking
 
-### 3. Analytics API
+### 3. Profile Picture API
+- **GET** `/api/profile-picture` - Get profile picture
+
+### 4. Analytics API
 - **GET** `/api/analytics` - Get statistics (total/recent submissions and downloads)
 
 ### 4. Legacy Status Check API
